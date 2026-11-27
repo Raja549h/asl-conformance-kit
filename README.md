@@ -1,3 +1,5 @@
+These vectors cover the legacy v1.0.0 release only and are now archived (read-only).
+ASL v2 is out: View the updated runtime proofs, 161 conformance vectors, and asl-probe diagnostics at (https://asl-v2.pages.dev/) (the asl-d runtime is closed-source).
 # ASL Conformance Kit
 
 This repository contains public conformance artifacts for the Agent Safety Layer (ASL). It is intentionally separate from the ASL implementation repository and does not include the ASL source tree or test suite.
